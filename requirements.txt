@@ -1,0 +1,7 @@
+openai
+gspread
+google-auth
+requests
+beautifulsoup4
+playwright
+python-dotenv
